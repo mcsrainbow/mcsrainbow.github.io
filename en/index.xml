@@ -12,7 +12,9 @@
     <pubDate>Wed, 08 Jul 2026 09:51:20 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2026/07/the-tall-coworker-on-the-night-shift/</guid>
-    <description><![CDATA[<p>In the dream, I met a tall coworker who often worked the night shift.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2026/07/the-tall-coworker-on-the-night-shift/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>In the dream, I met a tall coworker who often worked the night shift.</p>]]></description>
 </item>
 <item>
     <title>Using SOPS &#43; age to Encrypt Files</title>
@@ -20,7 +22,9 @@
     <pubDate>Tue, 03 Feb 2026 18:51:44 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2026/02/using-sops-age-to-encrypt-files/</guid>
-    <description><![CDATA[<p><a href="https://github.com/getsops/sops" target="_blank" rel="noopener noreferrer ">SOPS</a> stands for Secrets OPerationS, with an official description as &ldquo;Simple and flexible tool for managing secrets&rdquo;.<br>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2026/02/using-sops-age-to-encrypt-files/featured-image.png" referrerpolicy="no-referrer">
+            </div><p><a href="https://github.com/getsops/sops" target="_blank" rel="noopener noreferrer ">SOPS</a> stands for Secrets OPerationS, with an official description as &ldquo;Simple and flexible tool for managing secrets&rdquo;.<br>
 With the <a href="https://github.com/FiloSottile/age" target="_blank" rel="noopener noreferrer ">age</a>, it offers more convenient private key management, more intuitive operations, and easier integration with CI compared to git-crypt.</p>]]></description>
 </item>
 <item>
@@ -29,7 +33,9 @@ With the <a href="https://github.com/FiloSottile/age" target="_blank" rel="noope
     <pubDate>Mon, 27 Oct 2025 15:35:29 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/10/using-uv-to-create-and-manage-python-project/</guid>
-    <description><![CDATA[<p>uv is a Python package and project manager developed by Astral, written in Rust and designed to replace tools such as pip and virtualenv.<br>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/10/using-uv-to-create-and-manage-python-project/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>uv is a Python package and project manager developed by Astral, written in Rust and designed to replace tools such as pip and virtualenv.<br>
 uv provides performance 10 to 100 times faster than existing tools while maintaining compatibility with requirements.txt and pyproject.toml files.</p>]]></description>
 </item>
 <item>
@@ -38,7 +44,9 @@ uv provides performance 10 to 100 times faster than existing tools while maintai
     <pubDate>Mon, 22 Sep 2025 10:47:19 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/09/quickstart-flink-sql-unified-batch-and-streaming/</guid>
-    <description><![CDATA[<p>Set up a minimal CDC (Change Data Capture) and Unified Batch and Streaming processing using Docker, MySQL, and Flink SQL.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/quickstart-flink-sql-unified-batch-and-streaming/featured-image.png" referrerpolicy="no-referrer">
+            </div><p>Set up a minimal CDC (Change Data Capture) and Unified Batch and Streaming processing using Docker, MySQL, and Flink SQL.</p>]]></description>
 </item>
 <item>
     <title>Quickstart Debezium MySQL Kafka CDC</title>
@@ -46,7 +54,9 @@ uv provides performance 10 to 100 times faster than existing tools while maintai
     <pubDate>Thu, 18 Sep 2025 16:55:00 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/09/quickstart-debezium-mysql-kafka-cdc/</guid>
-    <description><![CDATA[<p>Set up a minimal Debezium MySQL Kafka CDC (Change Data Capture) stack using Docker, KRaft, and Kafdrop.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/quickstart-debezium-mysql-kafka-cdc/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>Set up a minimal Debezium MySQL Kafka CDC (Change Data Capture) stack using Docker, KRaft, and Kafdrop.</p>]]></description>
 </item>
 <item>
     <title>Notes from &#34;The Crowd: A Study of the Popular Mind&#34;</title>
@@ -54,7 +64,9 @@ uv provides performance 10 to 100 times faster than existing tools while maintai
     <pubDate>Thu, 11 Sep 2025 20:30:04 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/09/notes-from-the-crowd-a-study-of-the-popular-mind/</guid>
-    <description><![CDATA[<p>In a crowd, the individual loses conscious personality and rational judgment, becoming dominated by emotion, suggestion, and the collective unconscious, which leads to impulsive, credulous, and irrational behavior.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/notes-from-the-crowd-a-study-of-the-popular-mind/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>In a crowd, the individual loses conscious personality and rational judgment, becoming dominated by emotion, suggestion, and the collective unconscious, which leads to impulsive, credulous, and irrational behavior.</p>]]></description>
 </item>
 <item>
     <title>Notes from &#34;How to Read a Book: The Classic Guide to Intelligent Reading&#34;</title>
@@ -62,7 +74,9 @@ uv provides performance 10 to 100 times faster than existing tools while maintai
     <pubDate>Wed, 10 Sep 2025 11:08:00 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/09/notes-from-how-to-read-a-book/</guid>
-    <description><![CDATA[<p>Four levels of reading: Elementary(Basic), Inspectional(Review), Analytical, and Syntopical(Subject).</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/notes-from-how-to-read-a-book/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>Four levels of reading: Elementary(Basic), Inspectional(Review), Analytical, and Syntopical(Subject).</p>]]></description>
 </item>
 <item>
     <title>Notes from &#34;The Lean Startup: How Today’s Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses&#34;</title>
@@ -70,7 +84,9 @@ uv provides performance 10 to 100 times faster than existing tools while maintai
     <pubDate>Mon, 08 Sep 2025 12:35:53 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/09/notes-from-the-lean-startup/</guid>
-    <description><![CDATA[<p>Lean Startup is about quickly building a simple version of a concept, testing it with real users, learning from the results, and improving quickly to reduce the wastage of time and resources.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/notes-from-the-lean-startup/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>Lean Startup is about quickly building a simple version of a concept, testing it with real users, learning from the results, and improving quickly to reduce the wastage of time and resources.</p>]]></description>
 </item>
 <item>
     <title>Best Practices for Commits, Branching and Versioning</title>
@@ -78,7 +94,9 @@ uv provides performance 10 to 100 times faster than existing tools while maintai
     <pubDate>Wed, 30 Jul 2025 13:17:40 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/07/commit-branching-versioning-best-practices/</guid>
-    <description><![CDATA[<p>Presenting conventional commits, branching models, semantic versioning, and source-based versioning in YAML format.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/07/commit-branching-versioning-best-practices/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>Presenting conventional commits, branching models, semantic versioning, and source-based versioning in YAML format.</p>]]></description>
 </item>
 <item>
     <title>Cloud Native Glossary Lite</title>
@@ -86,7 +104,9 @@ uv provides performance 10 to 100 times faster than existing tools while maintai
     <pubDate>Mon, 28 Jul 2025 15:12:51 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/07/cloud-native-glossary-lite/</guid>
-    <description><![CDATA[<p>Reference: <a href="https://glossary.cncf.io/" target="_blank" rel="noopener noreferrer ">https://glossary.cncf.io/</a></p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/07/cloud-native-glossary-lite/featured-image.png" referrerpolicy="no-referrer">
+            </div><p>Reference: <a href="https://glossary.cncf.io/" target="_blank" rel="noopener noreferrer ">https://glossary.cncf.io/</a></p>]]></description>
 </item>
 </channel>
 </rss>

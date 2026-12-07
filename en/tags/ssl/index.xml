@@ -10,7 +10,9 @@
     <pubDate>Sun, 07 Nov 2021 11:06:54 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2021/11/how-to-generate-self-signed-ssl-certificates/</guid>
-    <description><![CDATA[<p>It is also important to deploy HTTPS services for internal private domains.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2021/11/how-to-generate-self-signed-ssl-certificates/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>It is also important to deploy HTTPS services for internal private domains.</p>]]></description>
 </item>
 </channel>
 </rss>

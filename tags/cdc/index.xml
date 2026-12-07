@@ -10,7 +10,9 @@
     <pubDate>Mon, 22 Sep 2025 10:47:19 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2025/09/quickstart-flink-sql-unified-batch-and-streaming/</guid>
-    <description><![CDATA[<p>使用 Docker、MySQL 和 Flink 快速实践最小化的实时数据采集与流批一体分析。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/quickstart-flink-sql-unified-batch-and-streaming/featured-image.png" referrerpolicy="no-referrer">
+            </div><p>使用 Docker、MySQL 和 Flink 快速实践最小化的实时数据采集与流批一体分析。</p>]]></description>
 </item>
 <item>
     <title>快速实践 Debezium MySQL Kafka CDC</title>
@@ -18,7 +20,9 @@
     <pubDate>Thu, 18 Sep 2025 16:55:00 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2025/09/quickstart-debezium-mysql-kafka-cdc/</guid>
-    <description><![CDATA[<p>使用 Docker、KRaft 和 Kafdrop 快速实践最小化的 Debezium MySQL Kafka CDC (Change Data Capture)。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/quickstart-debezium-mysql-kafka-cdc/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>使用 Docker、KRaft 和 Kafdrop 快速实践最小化的 Debezium MySQL Kafka CDC (Change Data Capture)。</p>]]></description>
 </item>
 </channel>
 </rss>

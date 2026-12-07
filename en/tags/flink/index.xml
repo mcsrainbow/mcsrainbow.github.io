@@ -10,7 +10,9 @@
     <pubDate>Mon, 22 Sep 2025 10:47:19 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/09/quickstart-flink-sql-unified-batch-and-streaming/</guid>
-    <description><![CDATA[<p>Set up a minimal CDC (Change Data Capture) and Unified Batch and Streaming processing using Docker, MySQL, and Flink SQL.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/quickstart-flink-sql-unified-batch-and-streaming/featured-image.png" referrerpolicy="no-referrer">
+            </div><p>Set up a minimal CDC (Change Data Capture) and Unified Batch and Streaming processing using Docker, MySQL, and Flink SQL.</p>]]></description>
 </item>
 </channel>
 </rss>

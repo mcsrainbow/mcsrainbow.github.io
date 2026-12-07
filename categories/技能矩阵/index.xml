@@ -10,7 +10,9 @@
     <pubDate>Tue, 03 Feb 2026 18:51:44 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2026/02/using-sops-age-to-encrypt-files/</guid>
-    <description><![CDATA[<p><a href="https://github.com/getsops/sops" target="_blank" rel="noopener noreferrer ">SOPS</a> 的全称是 Secrets OPerationS，官方简介为 Simple and flexible tool for managing secrets，定位是简单灵活的密钥管理工具。<br>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2026/02/using-sops-age-to-encrypt-files/featured-image.png" referrerpolicy="no-referrer">
+            </div><p><a href="https://github.com/getsops/sops" target="_blank" rel="noopener noreferrer ">SOPS</a> 的全称是 Secrets OPerationS，官方简介为 Simple and flexible tool for managing secrets，定位是简单灵活的密钥管理工具。<br>
 与 <a href="https://github.com/FiloSottile/age" target="_blank" rel="noopener noreferrer ">age</a> 加解密工具配合后，相比 git-crypt，管理私钥更方便、操作更直观、更容易与 CI 集成。</p>]]></description>
 </item>
 <item>
@@ -19,7 +21,9 @@
     <pubDate>Mon, 27 Oct 2025 15:35:29 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2025/10/using-uv-to-create-and-manage-python-project/</guid>
-    <description><![CDATA[<p>uv 是一个 Python 包和项目管理器，由 Astral 开发，它使用 Rust 编写，旨在替代 pip 和 virtualenv 等工具。<br>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/10/using-uv-to-create-and-manage-python-project/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>uv 是一个 Python 包和项目管理器，由 Astral 开发，它使用 Rust 编写，旨在替代 pip 和 virtualenv 等工具。<br>
 uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirements.txt 和 pyproject.toml 文件的兼容性。</p>]]></description>
 </item>
 <item>
@@ -28,7 +32,9 @@ uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirem
     <pubDate>Mon, 22 Sep 2025 10:47:19 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2025/09/quickstart-flink-sql-unified-batch-and-streaming/</guid>
-    <description><![CDATA[<p>使用 Docker、MySQL 和 Flink 快速实践最小化的实时数据采集与流批一体分析。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/quickstart-flink-sql-unified-batch-and-streaming/featured-image.png" referrerpolicy="no-referrer">
+            </div><p>使用 Docker、MySQL 和 Flink 快速实践最小化的实时数据采集与流批一体分析。</p>]]></description>
 </item>
 <item>
     <title>快速实践 Debezium MySQL Kafka CDC</title>
@@ -36,7 +42,9 @@ uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirem
     <pubDate>Thu, 18 Sep 2025 16:55:00 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2025/09/quickstart-debezium-mysql-kafka-cdc/</guid>
-    <description><![CDATA[<p>使用 Docker、KRaft 和 Kafdrop 快速实践最小化的 Debezium MySQL Kafka CDC (Change Data Capture)。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/09/quickstart-debezium-mysql-kafka-cdc/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>使用 Docker、KRaft 和 Kafdrop 快速实践最小化的 Debezium MySQL Kafka CDC (Change Data Capture)。</p>]]></description>
 </item>
 <item>
     <title>代码提交&#43;分支管理&#43;版本管理最佳实践</title>
@@ -44,7 +52,9 @@ uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirem
     <pubDate>Wed, 30 Jul 2025 13:17:40 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2025/07/commit-branching-versioning-best-practices/</guid>
-    <description><![CDATA[<p>以更契合工程师习惯的 YAML 文档格式, 展示约定式提交、分支管理模型、语义化版本与基于源代码的版本等最佳实践。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/07/commit-branching-versioning-best-practices/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>以更契合工程师习惯的 YAML 文档格式, 展示约定式提交、分支管理模型、语义化版本与基于源代码的版本等最佳实践。</p>]]></description>
 </item>
 <item>
     <title>健康检查端点 /healthz 设计实践</title>
@@ -52,7 +62,9 @@ uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirem
     <pubDate>Fri, 18 Jul 2025 12:02:05 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2025/07/health-check-endpoint-healthz-design-practice/</guid>
-    <description><![CDATA[<p>设计一个具有关键检查和独立外部监控的健康检查端点。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/07/health-check-endpoint-healthz-design-practice/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>设计一个具有关键检查和独立外部监控的健康检查端点。</p>]]></description>
 </item>
 <item>
     <title>Kubernetes 多环境多应用编排实践</title>
@@ -60,7 +72,9 @@ uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirem
     <pubDate>Tue, 10 Sep 2024 18:37:39 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2024/09/kubernetes-multi-environment-and-multi-application-orchestration-practice/</guid>
-    <description><![CDATA[<p>通过 YAML(Manifests)、Kustomize 和 Helm 各自实现一套相同配置的 Kubernetes 多环境多应用编排，可以快速的上手 Kustomize 和 Helm，并了解到它们之间的差异。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2024/09/kubernetes-multi-environment-and-multi-application-orchestration-practice/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>通过 YAML(Manifests)、Kustomize 和 Helm 各自实现一套相同配置的 Kubernetes 多环境多应用编排，可以快速的上手 Kustomize 和 Helm，并了解到它们之间的差异。</p>]]></description>
 </item>
 <item>
     <title>Kubernetes 容器健康检查和优雅终止</title>
@@ -68,7 +82,9 @@ uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirem
     <pubDate>Wed, 03 Jul 2024 17:27:44 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2024/07/kubernetes-container-healthcheck-and-graceful-termination/</guid>
-    <description><![CDATA[<p>在 Kubernetes 中启用容器健康检查和优雅终止，并结合应用自身特点进行配置，可以提升生产环境的应用稳定性，减少上线事故和误报。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2024/07/kubernetes-container-healthcheck-and-graceful-termination/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>在 Kubernetes 中启用容器健康检查和优雅终止，并结合应用自身特点进行配置，可以提升生产环境的应用稳定性，减少上线事故和误报。</p>]]></description>
 </item>
 <item>
     <title>阿里云官方矢量图标和 draw.io 自定义图标库</title>
@@ -76,7 +92,9 @@ uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirem
     <pubDate>Thu, 04 Jan 2024 16:39:06 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2024/01/alibaba-cloud-official-vector-icons-and-drawio-custom-libraries/</guid>
-    <description><![CDATA[<p>我收集整理了一套完整的阿里云矢量图标，分别标注了中英文名称，并生成了相应的 draw.io 图标库。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2024/01/alibaba-cloud-official-vector-icons-and-drawio-custom-libraries/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>我收集整理了一套完整的阿里云矢量图标，分别标注了中英文名称，并生成了相应的 draw.io 图标库。</p>]]></description>
 </item>
 <item>
     <title>使用 git-crypt 加解密 Git 中的文件</title>
@@ -84,7 +102,9 @@ uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirem
     <pubDate>Mon, 18 Dec 2023 17:50:15 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2023/12/using-git-crypt-to-encrypt-files-in-git/</guid>
-    <description><![CDATA[<p>git-crypt 是一个用于加密和解密文件的工具，可以与 Git 仓库无缝集成，允许用户安全地存储和共享敏感数据。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2023/12/using-git-crypt-to-encrypt-files-in-git/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>git-crypt 是一个用于加密和解密文件的工具，可以与 Git 仓库无缝集成，允许用户安全地存储和共享敏感数据。</p>]]></description>
 </item>
 </channel>
 </rss>

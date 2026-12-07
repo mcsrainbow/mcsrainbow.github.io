@@ -10,7 +10,9 @@
     <pubDate>Mon, 27 Oct 2025 15:35:29 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2025/10/using-uv-to-create-and-manage-python-project/</guid>
-    <description><![CDATA[<p>uv is a Python package and project manager developed by Astral, written in Rust and designed to replace tools such as pip and virtualenv.<br>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/10/using-uv-to-create-and-manage-python-project/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>uv is a Python package and project manager developed by Astral, written in Rust and designed to replace tools such as pip and virtualenv.<br>
 uv provides performance 10 to 100 times faster than existing tools while maintaining compatibility with requirements.txt and pyproject.toml files.</p>]]></description>
 </item>
 </channel>

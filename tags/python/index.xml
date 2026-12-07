@@ -10,7 +10,9 @@
     <pubDate>Mon, 27 Oct 2025 15:35:29 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2025/10/using-uv-to-create-and-manage-python-project/</guid>
-    <description><![CDATA[<p>uv 是一个 Python 包和项目管理器，由 Astral 开发，它使用 Rust 编写，旨在替代 pip 和 virtualenv 等工具。<br>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2025/10/using-uv-to-create-and-manage-python-project/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>uv 是一个 Python 包和项目管理器，由 Astral 开发，它使用 Rust 编写，旨在替代 pip 和 virtualenv 等工具。<br>
 uv 提供了比现有工具快10到100倍的性能，同时保持了对 requirements.txt 和 pyproject.toml 文件的兼容性。</p>]]></description>
 </item>
 </channel>

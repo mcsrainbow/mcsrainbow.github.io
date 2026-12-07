@@ -10,7 +10,9 @@
     <pubDate>Tue, 03 Feb 2026 18:51:44 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2026/02/using-sops-age-to-encrypt-files/</guid>
-    <description><![CDATA[<p><a href="https://github.com/getsops/sops" target="_blank" rel="noopener noreferrer ">SOPS</a> stands for Secrets OPerationS, with an official description as &ldquo;Simple and flexible tool for managing secrets&rdquo;.<br>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2026/02/using-sops-age-to-encrypt-files/featured-image.png" referrerpolicy="no-referrer">
+            </div><p><a href="https://github.com/getsops/sops" target="_blank" rel="noopener noreferrer ">SOPS</a> stands for Secrets OPerationS, with an official description as &ldquo;Simple and flexible tool for managing secrets&rdquo;.<br>
 With the <a href="https://github.com/FiloSottile/age" target="_blank" rel="noopener noreferrer ">age</a>, it offers more convenient private key management, more intuitive operations, and easier integration with CI compared to git-crypt.</p>]]></description>
 </item>
 <item>
@@ -19,7 +21,9 @@ With the <a href="https://github.com/FiloSottile/age" target="_blank" rel="noope
     <pubDate>Mon, 18 Dec 2023 17:50:15 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2023/12/using-git-crypt-to-encrypt-files-in-git/</guid>
-    <description><![CDATA[<p>git-crypt is a tool for encrypting and decrypting files that integrates seamlessly with Git repositories, allowing users to securely store and share sensitive data.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2023/12/using-git-crypt-to-encrypt-files-in-git/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>git-crypt is a tool for encrypting and decrypting files that integrates seamlessly with Git repositories, allowing users to securely store and share sensitive data.</p>]]></description>
 </item>
 <item>
     <title>Enhance AWS S3 Data Security with Bucket Level Policy</title>
@@ -27,7 +31,9 @@ With the <a href="https://github.com/FiloSottile/age" target="_blank" rel="noope
     <pubDate>Sun, 20 Nov 2022 22:31:30 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2022/11/enhance-aws-s3-data-security-with-bucket-level-policy/</guid>
-    <description><![CDATA[<p>After restricting the source of S3 Bucket access requests through Bucket Level Policy, the data in AWS S3 Bucket can still be secured even if AKSK is compromised.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2022/11/enhance-aws-s3-data-security-with-bucket-level-policy/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>After restricting the source of S3 Bucket access requests through Bucket Level Policy, the data in AWS S3 Bucket can still be secured even if AKSK is compromised.</p>]]></description>
 </item>
 <item>
     <title>How to Generate Self-signed SSL Certificates</title>
@@ -35,7 +41,9 @@ With the <a href="https://github.com/FiloSottile/age" target="_blank" rel="noope
     <pubDate>Sun, 07 Nov 2021 11:06:54 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/en/2021/11/how-to-generate-self-signed-ssl-certificates/</guid>
-    <description><![CDATA[<p>It is also important to deploy HTTPS services for internal private domains.</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2021/11/how-to-generate-self-signed-ssl-certificates/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>It is also important to deploy HTTPS services for internal private domains.</p>]]></description>
 </item>
 </channel>
 </rss>

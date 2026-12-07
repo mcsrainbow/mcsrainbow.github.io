@@ -10,7 +10,9 @@
     <pubDate>Sun, 07 Nov 2021 11:06:54 &#43;0800</pubDate>
     <author>guosuiyu@gmail.com (mcsrainbow)</author>
     <guid>https://blog.heylinux.com/2021/11/how-to-generate-self-signed-ssl-certificates/</guid>
-    <description><![CDATA[<p>在互联网全站 HTTPS 的时代，内部私有域名的 HTTPS 服务部署也尤为重要。</p>]]></description>
+    <description><![CDATA[<div class="featured-image">
+                <img src="https://blog.heylinux.com/2021/11/how-to-generate-self-signed-ssl-certificates/featured-image.jpeg" referrerpolicy="no-referrer">
+            </div><p>在互联网全站 HTTPS 的时代，内部私有域名的 HTTPS 服务部署也尤为重要。</p>]]></description>
 </item>
 </channel>
 </rss>
