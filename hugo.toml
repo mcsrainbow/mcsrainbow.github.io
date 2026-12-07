@@ -108,6 +108,11 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       [languages.zh-cn.params.author]
         name = "mcsrainbow"
         email = "guosuiyu@gmail.com"
+        link = "https://github.com/mcsrainbow"
+      # post author config, matched by the front matter author name
+      # 文章作者配置，通过前置参数中的作者名称匹配
+      [languages.zh-cn.params.authors.damon]
+        name = "郭冬"
         link = "/about/"
       # search config
       # 搜索配置
@@ -248,6 +253,11 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       [languages.en.params.author]
         name = "mcsrainbow"
         email = "guosuiyu@gmail.com"
+        link = "https://github.com/mcsrainbow"
+      # post author config, matched by the front matter author name
+      # 文章作者配置，通过前置参数中的作者名称匹配
+      [languages.en.params.authors.damon]
+        name = "Damon"
         link = "/en/about/"
       # search config
       # 搜索配置
