@@ -572,10 +572,10 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
     # 评论系统设置
     [params.page.comment]
       enable = true
+      type = "giscus"
       # utterances comment config (https://utteranc.es/)
       # utterances comment 评论系统设置 (https://utteranc.es/)
       [params.page.comment.utterances]
-        enable = false
         # owner/repo
         repo = "mcsrainbow/mcsrainbow.github.io"
         issueTerm = "title"
@@ -587,7 +587,6 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
       [params.page.comment.giscus]
         # You can refer to the official documentation of giscus to use the following configuration.
         # 你可以参考官方文档来使用下列配置
-        enable = true
         repo = "mcsrainbow/mcsrainbow.github.io"
         repoId = "R_kgDOJ24LIQ"
         category = "Announcements"
