@@ -4,7 +4,7 @@
         <link>https://blog.heylinux.com/en/tags/podman/</link>
         <description>Podman - Tag - Hey! Linux</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>guosuiyu@gmail.com (mcsrainbow)</managingEditor>
-            <webMaster>guosuiyu@gmail.com (mcsrainbow)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Thu, 07 Dec 2023 10:57:19 &#43;0800</lastBuildDate><atom:link href="https://blog.heylinux.com/en/tags/podman/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>guosuiyu@gmail.com (mcsrainbow)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Thu, 07 Dec 2023 10:57:19 &#43;0800</lastBuildDate><atom:link href="https://blog.heylinux.com/en/tags/podman/index.xml" rel="self" type="application/rss+xml" /><item>
     <title>Lightweight Kubernetes Distributions Practices</title>
     <link>https://blog.heylinux.com/en/2023/12/lightweight-kubernetes-distributions-practices/</link>
     <pubDate>Thu, 07 Dec 2023 10:57:19 &#43;0800</pubDate>

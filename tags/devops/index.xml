@@ -4,7 +4,7 @@
         <link>https://blog.heylinux.com/tags/devops/</link>
         <description>DevOps - 标签 - Hey! Linux</description>
         <generator>Hugo -- gohugo.io</generator><language>zh-CN</language><managingEditor>guosuiyu@gmail.com (mcsrainbow)</managingEditor>
-            <webMaster>guosuiyu@gmail.com (mcsrainbow)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Wed, 30 Jul 2025 13:17:40 &#43;0800</lastBuildDate><atom:link href="https://blog.heylinux.com/tags/devops/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>guosuiyu@gmail.com (mcsrainbow)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Wed, 30 Jul 2025 13:17:40 &#43;0800</lastBuildDate><atom:link href="https://blog.heylinux.com/tags/devops/index.xml" rel="self" type="application/rss+xml" /><item>
     <title>代码提交&#43;分支管理&#43;版本管理最佳实践</title>
     <link>https://blog.heylinux.com/2025/07/commit-branching-versioning-best-practices/</link>
     <pubDate>Wed, 30 Jul 2025 13:17:40 &#43;0800</pubDate>
