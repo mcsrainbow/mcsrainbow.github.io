@@ -452,12 +452,6 @@ ignoreErrors = ["error-remote-getjson", "error-missing-instagram-accesstoken"]
     # android browser theme color
     # android 浏览器主题色
     themeColor = "#ffffff"
-    # safari mask icon color
-    # safari 图标颜色
-    iconColor = "#5bbad5"
-    # windows v8-11 tile color
-    # windows v8-11 磁贴颜色
-    tileColor = "#da532c"
 
   # Security config
   # 安全配置
