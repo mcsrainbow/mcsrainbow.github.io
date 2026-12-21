@@ -92,7 +92,7 @@ openssl x509 -req -in star.heylinux.com.csr -CA rootCA.heylinux.com.pem -CAkey r
 openssl x509 -text -noout -in star.heylinux.com.crt
 ```
 
-```plaintext
+```text
 Certificate:
     Data:
         Version: 3 (0x2)
@@ -318,7 +318,7 @@ sudo chmod +x /usr/local/bin/cfssl*
 cfssl gencert -initca rootCA.json | cfssljson -bare rootCA.heylinux.com
 ```
 
-```plaintext
+```text
 2021/11/13 05:11:48 [INFO] generating a new CA key and certificate from CSR
 2021/11/13 05:11:48 [INFO] generate received request
 2021/11/13 05:11:48 [INFO] received CSR
@@ -331,7 +331,7 @@ cfssl gencert -initca rootCA.json | cfssljson -bare rootCA.heylinux.com
 ls -1
 ```
 
-```plaintext
+```text
 rootCA.heylinux.com.csr
 rootCA.heylinux.com-key.pem
 rootCA.heylinux.com.pem
@@ -455,7 +455,7 @@ mv star.heylinux.com-key.pem star.heylinux.com.key
 ls -1
 ```
 
-```plaintext
+```text
 rootCA.heylinux.com.csr
 rootCA.heylinux.com.key
 rootCA.heylinux.com.pem

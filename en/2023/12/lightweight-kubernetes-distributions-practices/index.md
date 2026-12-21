@@ -28,13 +28,13 @@ Installer: Homebrew
 
 ### Setup Podman
 
-```plaintext
+```text
 ➜ brew install podman
 ==> Installing dependencies for podman: capstone, dtc, pcre2, gettext, glib, gmp, libtasn1, nettle, p11-kit, openssl@3, libnghttp2, unbound, gnutls, jpeg-turbo, libpng, libslirp, libssh, libusb, lzo, pixman, snappy, vde and qemu
 ==> podman
 ```
 
-```plaintext
+```text
 ➜ podman machine init --cpus 2 --memory 2048 --disk-size 20 --rootful
 Downloading VM image: fedora-coreos-39.20231204.2.1-qemu.aarch64.qcow2.xz: done
 Extracting compressed file: podman-machine-default_fedora-coreos-39.20231204.2.1-qemu.aarch64.qcow2: done
@@ -42,7 +42,7 @@ Image resized.
 Machine init complete
 ```
 
-```plaintext
+```text
 ➜ podman machine start
 Starting machine "podman-machine-default"
 Waiting for VM ...
@@ -62,7 +62,7 @@ If you would like to install it, run the following commands:
 Machine "podman-machine-default" started successfully
 ```
 
-```plaintext
+```text
 ➜ podman machine list
 NAME                    VM TYPE     CREATED        LAST UP            CPUS        MEMORY      DISK SIZE
 podman-machine-default  qemu        8 minutes ago  Currently running  2           2GiB        20GiB
@@ -70,18 +70,18 @@ podman-machine-default  qemu        8 minutes ago  Currently running  2         
 
 ### Setup Minikube
 
-```plaintext
+```text
 ➜ brew install minikube
 ==> Installing dependencies for minikube: kubernetes-cli
 ==> minikube
 ```
 
-```plaintext
+```text
 ➜ minikube config set driver podman
 These changes will take effect upon a minikube delete and then a minikube start
 ```
 
-```plaintext
+```text
 ➜ minikube start --driver=podman --kubernetes-version=v1.28.3
 minikube v1.32.0 on Darwin 14.1.2 (arm64)
 Using the podman (experimental) driver based on user configuration
@@ -107,7 +107,7 @@ Enabled addons: storage-provisioner, default-storageclass
 Done! kubectl is now configured to use "minikube" cluster and "default" namespace by default
 ```
 
-```plaintext
+```text
 ➜ minikube status
 minikube
 type: Control Plane
@@ -117,7 +117,7 @@ apiserver: Running
 kubeconfig: Configured
 ```
 
-```plaintext
+```text
 ➜ kubectl get namespaces
 NAME              STATUS   AGE
 default           Active   4m40s
@@ -171,13 +171,13 @@ spec:
       port: 80
 ```
 
-```plaintext
+```text
 ➜ kubectl apply -f nginx-deploy-svc.yaml 
 deployment.apps/nginx-deploy created
 service/nginx-svc created
 ```
 
-```plaintext
+```text
 ➜ kubectl get all
 NAME                                READY   STATUS    RESTARTS   AGE
 pod/nginx-deploy-7c5ddbdf54-4d8c2   1/1     Running   0          67s
@@ -194,7 +194,7 @@ NAME                                      DESIRED   CURRENT   READY   AGE
 replicaset.apps/nginx-deploy-7c5ddbdf54   2         2         2       67s
 ```
 
-```plaintext
+```text
 ➜ minikube service nginx-svc --url
 http://127.0.0.1:51726
 Because you are using a Docker driver on darwin, the terminal needs to be open to run it.
@@ -206,14 +206,14 @@ Access Nginx via Tunnel: http://127.0.0.1:51726
 
 ### Cleanup Minikube and Podman
 
-```plaintext
+```text
 ➜ minikube stop
 Stopping node "minikube"  ...
 Powering off "minikube" via SSH ...
 1 node stopped.
 ```
 
-```plaintext
+```text
 ➜ minikube status
 minikube
 type: Control Plane
@@ -223,7 +223,7 @@ apiserver: Stopped
 kubeconfig: Stopped
 ```
 
-```plaintext
+```text
 ➜ minikube delete
 Deleting "minikube" in podman ...
 Deleting container "minikube" ...
@@ -231,19 +231,19 @@ Removing /Users/damonguo/.minikube/machines/minikube ...
 Removed all traces of the "minikube" cluster.
 ```
 
-```plaintext
+```text
 ➜ podman machine list
 NAME                    VM TYPE     CREATED         LAST UP            CPUS        MEMORY      DISK SIZE
 podman-machine-default  qemu        54 minutes ago  Currently running  2           2GiB        20GiB
 ```
 
-```plaintext
+```text
 ➜ podman machine stop podman-machine-default
 Waiting for VM to exit...
 Machine "podman-machine-default" stopped successfully
 ```
 
-```plaintext
+```text
 ➜ podman machine rm podman-machine-default
 The following files will be deleted:
 
@@ -258,7 +258,7 @@ The following files will be deleted:
 Are you sure you want to continue? [y/N] y
 ```
 
-```plaintext
+```text
 ➜ minikube delete --purge --all
 Successfully deleted all profiles
 Successfully purged minikube directory located at - [/Users/damonguo/.minikube]
@@ -284,14 +284,14 @@ Installer: Homebrew
 
 ### Setup KinD
 
-```plaintext
+```text
 ➜ brew install kind
 ==> Installing kind 
 ==> Pouring kind--0.20.0.arm64_sonoma.bottle.tar.gz
 ==> kind
 ```
 
-```plaintext
+```text
 ➜ kind version
 kind v0.20.0 go1.21.1 darwin/arm64
 ```
@@ -309,7 +309,7 @@ nodes:
     hostPort: 30080
 ```
 
-```plaintext
+```text
 ➜ kind create cluster --name mycluster --config=config-with-port-mapping.yaml
 Creating cluster "mycluster" ...
  ✓ Ensuring node image (kindest/node:v1.27.3)
@@ -326,18 +326,18 @@ kubectl cluster-info --context kind-mycluster
 Thanks for using kind!
 ```
 
-```plaintext
+```text
 ➜ kubectl cluster-info --context kind-mycluster
 Kubernetes control plane is running at https://127.0.0.1:64070
 CoreDNS is running at https://127.0.0.1:64070/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
 ```
 
-```plaintext
+```text
 ➜ kind get clusters
 mycluster
 ```
 
-```plaintext
+```text
 ➜ kubectl get nodes
 NAME                      STATUS   ROLES           AGE   VERSION
 mycluster-control-plane   Ready    control-plane   85s   v1.27.3
@@ -364,7 +364,7 @@ local-path-storage   Active   104s
 
 ### Deploy Nginx Service
 
-```plaintext
+```text
 ➜ kubectl get all
 NAME                 TYPE        CLUSTER-IP   EXTERNAL-IP   PORT(S)   AGE
 service/kubernetes   ClusterIP   10.96.0.1    <none>        443/TCP   119s
@@ -407,13 +407,13 @@ spec:
       nodePort: 30080
 ```
 
-```plaintext
+```text
 ➜ kubectl apply -f nginx-deploy-svc-portmapping.yaml
 deployment.apps/nginx-deploy created
 service/nginx-svc created
 ```
 
-```plaintext
+```text
 ➜ kubectl get all
 NAME                               READY   STATUS    RESTARTS   AGE
 pod/nginx-deploy-55f598f8d-f2c2q   1/1     Running   0          35s
@@ -436,7 +436,7 @@ Access Nginx via NodePort Local PortMapping: http://localhost:30080
 
 ### Cleanup KinD
 
-```plaintext
+```text
 ➜ kind delete cluster --name mycluster
 Deleting cluster "mycluster" ...
 Deleted nodes: ["mycluster-control-plane"]
@@ -471,7 +471,7 @@ Installer: Homebrew
 
 ### Setup Multipass
 
-```plaintext
+```text
 ➜ brew install --cask multipass
 ==> Downloading https://github.com/canonical/multipass/releases/download/v1.12.2/multipass-1.12.2+mac-Darwin.pkg
 ==> Installing Cask multipass
@@ -481,12 +481,12 @@ installer: The install was successful.
 multipass was successfully installed!
 ```
 
-```plaintext
+```text
 ➜ multipass launch --name k3s-server --cpus 1 --memory 1G --disk 10G
 Launched: k3s-server
 ```
 
-```plaintext
+```text
 ➜ multipass info k3s-server
 Name:           k3s-server
 State:          Running
@@ -502,7 +502,7 @@ Mounts:         --
 
 ### Setup K3S
 
-```plaintext
+```text
 ➜ multipass shell k3s-server
 Welcome to Ubuntu 22.04.3 LTS (GNU/Linux 5.15.0-89-generic aarch64)
 ubuntu@k3s-server:~$ curl -sfL https://get.k3s.io | sh -
@@ -546,12 +546,12 @@ ubuntu@k3s-server:~$ exit
 logout
 ```
 
-```plaintext
+```text
 ➜ multipass launch --name k3s-agent --cpus 1 --memory 1G --disk 10G
 Launched: k3s-agent
 ```
 
-```plaintext
+```text
 ➜ multipass list
 Name                    State             IPv4             Image
 k3s-server              Running           192.168.64.2     Ubuntu 22.04 LTS
@@ -560,7 +560,7 @@ k3s-server              Running           192.168.64.2     Ubuntu 22.04 LTS
 k3s-agent               Running           192.168.64.3     Ubuntu 22.04 LTS
 ```
 
-```plaintext
+```text
 ➜ multipass shell k3s-agent
 Welcome to Ubuntu 22.04.3 LTS (GNU/Linux 5.15.0-89-generic aarch64)
 ubuntu@k3s-agent:~$ curl -sfL https://get.k3s.io | K3S_URL=https://192.168.64.2:6443 K3S_TOKEN="K10fa8d62310e361852c7607ba12b9667cd05f52122df80ca928448200295bb0969::server:c421b343a4f042a2a3511156664a76b1" sh -
@@ -588,7 +588,7 @@ logout
 
 ### Deploy Nginx Service
 
-```plaintext
+```text
 ➜ multipass shell k3s-server
 Welcome to Ubuntu 22.04.3 LTS (GNU/Linux 5.15.0-89-generic aarch64)
 ubuntu@k3s-server:~$ sudo k3s kubectl get nodes
@@ -633,13 +633,13 @@ spec:
       port: 80
 ```
 
-```plaintext
+```text
 ubuntu@k3s-server:~$ sudo k3s kubectl apply -f nginx-deploy-svc.yaml 
 deployment.apps/nginx-deploy created
 service/nginx-svc created
 ```
 
-```plaintext
+```text
 ubuntu@k3s-server:~$ sudo k3s kubectl get all
 NAME                               READY   STATUS    RESTARTS   AGE
 pod/nginx-deploy-55f598f8d-pzr6n   1/1     Running   0          20m
@@ -659,7 +659,7 @@ ubuntu@k3s-server:~$ exit
 logout 
 ```
 
-```plaintext
+```text
 ➜ multipass list
 Name                    State             IPv4             Image
 k3s-server              Running           192.168.64.2     Ubuntu 22.04 LTS
@@ -676,7 +676,7 @@ Access Nginx via NodePort: http://192.168.64.2:32711
 
 ### Cleanup Multipass and K3S
 
-```plaintext
+```text
 ➜ multipass delete k3s-server k3s-agent
 
 ➜ multipass list
@@ -708,14 +708,14 @@ Installer: Homebrew
 
 ### Setup K3D
 
-```plaintext
+```text
 ➜ brew install k3d
 ==> Installing k3d 
 ==> Pouring k3d--5.6.0.arm64_sonoma.bottle.tar.gz
 ==> k3d
 ```
 
-```plaintext
+```text
 ➜ k3d version
 k3d version v5.6.0
 k3s version v1.27.5-k3s1 (default)
@@ -723,7 +723,7 @@ k3s version v1.27.5-k3s1 (default)
 
 Create a cluster 'mycluster', mapping the ingress port 80 to localhost:8081.
 
-```plaintext
+```text
 ➜ k3d cluster create mycluster -p "8081:80@loadbalancer" --agents 1
 INFO[0000] portmapping '8081:80' targets the loadbalancer: defaulting to [servers:*:proxy agents:*:proxy] 
 INFO[0000] Prep: Network                                
@@ -749,7 +749,7 @@ INFO[0015] You can now use it like this:
 kubectl cluster-info
 ```
 
-```plaintext
+```text
 ➜ kubectl cluster-info
 Kubernetes control plane is running at https://0.0.0.0:56685
 CoreDNS is running at https://0.0.0.0:56685/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy
@@ -758,7 +758,7 @@ Metrics-server is running at https://0.0.0.0:56685/api/v1/namespaces/kube-system
 
 ### Deploy Nginx Service
 
-```plaintext
+```text
 ➜ kubectl get all
 NAME                 TYPE        CLUSTER-IP   EXTERNAL-IP   PORT(S)   AGE
 service/kubernetes   ClusterIP   10.43.0.1    <none>        443/TCP   48s
@@ -818,14 +818,14 @@ spec:
                   number: 80
 ```
 
-```plaintext
+```text
 ➜ kubectl apply -f nginx-deploy-svc-ingress.yaml 
 deployment.apps/nginx-deploy created
 service/nginx-svc created
 ingress.networking.k8s.io/nginx-ingress created
 ```
 
-```plaintext
+```text
 ➜ kubectl get all
 NAME                               READY   STATUS    RESTARTS   AGE
 pod/nginx-deploy-55f598f8d-z9n5v   1/1     Running   0          2m
@@ -842,7 +842,7 @@ NAME                                     DESIRED   CURRENT   READY   AGE
 replicaset.apps/nginx-deploy-55f598f8d   2         2         2       2m
 ```
 
-```plaintext
+```text
 ➜ kubectl get ingress
 NAME            CLASS    HOSTS   ADDRESS                       PORTS   AGE
 nginx-ingress   <none>   *       192.168.167.2,192.168.167.3   80      2m56s
@@ -854,7 +854,7 @@ Access Nginx via Ingress: http://localhost:8081
 
 ### Cleanup K3D
 
-```plaintext
+```text
 ➜ k3d cluster list
 NAME        SERVERS   AGENTS   LOADBALANCER
 mycluster   1/1       1/1      true
@@ -890,7 +890,7 @@ Installer: Homebrew
 
 ### Setup Multipass
 
-```plaintext
+```text
 ➜ brew install --cask multipass
 ==> Downloading https://github.com/canonical/multipass/releases/download/v1.12.2/multipass-1.12.2+mac-Darwin.pkg
 ==> Installing Cask multipass
@@ -905,7 +905,7 @@ No instances found.
 
 ### Setup MicroK8s
 
-```plaintext
+```text
 ➜ brew install ubuntu/microk8s/microk8s
 ==> Tapping ubuntu/microk8s
 Cloning into '/opt/homebrew/Library/Taps/ubuntu/homebrew-microk8s'...
@@ -914,7 +914,7 @@ Cloning into '/opt/homebrew/Library/Taps/ubuntu/homebrew-microk8s'...
 Run `microk8s install` to start with MicroK8s
 ```
 
-```plaintext
+```text
 ➜ microk8s install
 Launched: microk8s-vm
 microk8s (1.28/stable) v1.28.15 from Canonical✓ installed
@@ -922,7 +922,7 @@ microk8s-integrator-macos 0.1 from Canonical✓ installed
 MicroK8s is up and running. See the available commands with `microk8s --help`.
 ```
 
-```plaintext
+```text
 ➜ microk8s status --wait-ready
 microk8s is running
 high-availability: no
@@ -955,7 +955,7 @@ addons:
     storage              # (core) Alias to hostpath-storage add-on, deprecated
 ```
 
-```plaintext
+```text
 ➜ multipass info microk8s-vm
 Name:           microk8s-vm
 State:          Running
@@ -973,7 +973,7 @@ Mounts:         --
 
 Enable addon ingress
 
-```plaintext
+```text
 ➜ microk8s enable ingress
 Infer repository core for addon ingress
 Enabling Ingress
@@ -1048,14 +1048,14 @@ spec:
                   number: 80
 ```
 
-```plaintext
+```text
 ➜ microk8s kubectl apply -f nginx-deploy-svc-ingress.yaml
 deployment.apps/nginx-deploy created
 service/nginx-svc created
 ingress.networking.k8s.io/nginx-ingress created
 ```
 
-```plaintext
+```text
 ➜ microk8s kubectl get all
 NAME                                READY   STATUS    RESTARTS   AGE
 pod/nginx-deploy-7c5ddbdf54-ld8xc   1/1     Running   0          62s
@@ -1072,7 +1072,7 @@ NAME                                      DESIRED   CURRENT   READY   AGE
 replicaset.apps/nginx-deploy-7c5ddbdf54   2         2         2       62s
 ```
 
-```plaintext
+```text
 ➜ microk8s kubectl get ingress
 NAME            CLASS    HOSTS   ADDRESS     PORTS   AGE
 nginx-ingress   public   *       127.0.0.1   80      2m17s
@@ -1084,7 +1084,7 @@ Access Nginx via Ingress: http://192.168.64.6:80
 
 ### Cleanup Multipass and MicroK8s
 
-```plaintext
+```text
 ➜ microk8s stop
 Stopped.
 
@@ -1124,7 +1124,7 @@ Installer: Homebrew
 
 ### Setup Multipass
 
-```plaintext
+```text
 ➜ brew install --cask multipass
 ==> Downloading https://github.com/canonical/multipass/releases/download/v1.16.0/multipass-1.16.0+mac-Darwin.pkg
 ==> Installing Cask multipass
@@ -1134,7 +1134,7 @@ installer: The install was successful.
 multipass was successfully installed!
 ```
 
-```plaintext
+```text
 ➜ multipass launch --name k0s-controller --cpus 1 --mem 1G --disk 10G
 Launched: k0s-controller
 
@@ -1142,7 +1142,7 @@ Launched: k0s-controller
 Launched: k0s-worker
 ```
 
-```plaintext
+```text
 ➜ multipass info k0s-controller
 Name:           k0s-controller
 State:          Running
@@ -1170,7 +1170,7 @@ Memory usage:   222.4MiB out of 952.9MiB
 Mounts:         --
 ```
 
-```plaintext
+```text
 ➜ multipass exec k0s-controller -- bash -c "mkdir -p ~/.ssh && echo '$(cat ~/.ssh/id_rsa.pub)' >> ~/.ssh/authorized_keys"
 ➜ multipass exec k0s-worker -- bash -c "mkdir -p ~/.ssh && echo '$(cat ~/.ssh/id_rsa.pub)' >> ~/.ssh/authorized_keys"
 
@@ -1188,7 +1188,7 @@ Connection to 192.168.64.8 closed.
 
 ### Setup K0S
 
-```plaintext
+```text
 ➜ brew install k0sproject/tap/k0sctl
 ==> Tapping k0sproject/tap
 Cloning into '/opt/homebrew/Library/Taps/k0sproject/homebrew-tap'...
@@ -1200,7 +1200,7 @@ Tapped 2 formulae (17 files, 98KB).
 /opt/homebrew/Cellar/k0sctl/0.25.1: 9 files, 18.6MB
 ```
 
-```plaintext
+```text
 ➜ k0sctl init > k0sctl.yaml
 ```
 
@@ -1248,7 +1248,7 @@ spec:
       controllerWorkers: false
 ```
 
-```plaintext
+```text
 ➜ k0sctl apply --config k0sctl.yaml
 INFO ==> Running phase: Set k0s version
 INFO Looking up latest stable k0s version
@@ -1295,7 +1295,7 @@ INFO Tip: To access the cluster you can now fetch the admin kubeconfig using:
 INFO      k0sctl kubeconfig
 ```
 
-```plaintext
+```text
 ➜ k0sctl kubeconfig > k0s.kubeconfig
 
 ➜ kubectl --kubeconfig=k0s.kubeconfig get all --all-namespaces
@@ -1363,7 +1363,7 @@ spec:
       port: 80
 ```
 
-```plaintext
+```text
 ➜ kubectl --kubeconfig=k0s.kubeconfig apply -f nginx-deploy-svc.yaml
 deployment.apps/nginx-deploy created
 service/nginx-svc created
@@ -1390,7 +1390,7 @@ Access Nginx via NodePort: http://192.168.64.8:32110
 
 ### Cleanup Multipass and K0S
 
-```plaintext
+```text
 ➜ multipass shell k0s-controller
 
 ubuntu@k0s-controller:~$ sudo k0s status
@@ -1410,7 +1410,7 @@ ubuntu@k0s-controller:~$ exit
 logout
 ```
 
-```plaintext
+```text
 ➜ multipass delete k0s-controller k0s-worker
 
 ➜ multipass list
@@ -1424,7 +1424,7 @@ k0s-worker              Deleted           --               Ubuntu 24.04 LTS
 No instances found.
 ```
 
-```plaintext
+```text
 ➜ brew uninstall --cask multipass
 
 ➜ brew uninstall k0sctl
@@ -1448,7 +1448,7 @@ Installer: Homebrew
 
 ### Setup Talos
 
-```plaintext
+```text
 ➜ brew install siderolabs/tap/talosctl
 ==> Tapping siderolabs/tap
 Cloning into '/opt/homebrew/Library/Taps/siderolabs/homebrew-tap'...
@@ -1460,7 +1460,7 @@ Cloning into '/opt/homebrew/Library/Taps/siderolabs/homebrew-tap'...
 /opt/homebrew/Cellar/talosctl/1.10.5: 7 files, 85.6MB, built in 4 seconds
 ```
 
-```plaintext
+```text
 ➜ talosctl cluster create
 validating CIDR and reserving IPs
 generating PKI and tokens
@@ -1504,7 +1504,7 @@ NAME                            TYPE           IP         CPU    RAM      DISK
 /talos-default-worker-1         worker         10.5.0.3   2.00   2.1 GB   -
 ```
 
-```plaintext
+```text
 ➜ kubectl get nodes -o wide
 NAME                           STATUS   ROLES           AGE    VERSION   INTERNAL-IP   EXTERNAL-IP   OS-IMAGE          KERNEL-VERSION                         CONTAINER-RUNTIME
 talos-default-controlplane-1   Ready    control-plane   108s   v1.33.2   10.5.0.2      <none>        Talos (v1.10.5)   6.14.10-orbstack-00291-g1b252bd3edea   containerd://2.0.5
@@ -1549,14 +1549,14 @@ spec:
       port: 80
 ```
 
-```plaintext
+```text
 ➜ kubectl apply -f nginx-deploy-svc.yaml
 Warning: would violate PodSecurity "restricted:latest": allowPrivilegeEscalation != false (container "nginx" must set securityContext.allowPrivilegeEscalation=false), unrestricted capabilities (container "nginx" must set securityContext.capabilities.drop=["ALL"]), runAsNonRoot != true (pod or container "nginx" must set securityContext.runAsNonRoot=true), seccompProfile (pod or container "nginx" must set securityContext.seccompProfile.type to "RuntimeDefault" or "Localhost")
 deployment.apps/nginx-deploy created
 service/nginx-svc created
 ```
 
-```plaintext
+```text
 ➜ kubectl get all
 NAME                                READY   STATUS    RESTARTS   AGE
 pod/nginx-deploy-86c57bc6b8-dk5fh   1/1     Running   0          33s
@@ -1573,7 +1573,7 @@ NAME                                      DESIRED   CURRENT   READY   AGE
 replicaset.apps/nginx-deploy-86c57bc6b8   2         2         2       33s
 ```
 
-```plaintext
+```text
 ➜ kubectl port-forward svc/nginx-svc 30081:80
 Forwarding from 127.0.0.1:30081 -> 80
 Forwarding from [::1]:30081 -> 80
@@ -1585,7 +1585,7 @@ Access Nginx via NodePort Local PortMapping: http://127.0.0.1:30081
 
 ### Cleanup Talos
 
-```plaintext
+```text
 ➜ talosctl cluster destroy
 destroying node talos-default-controlplane-1
 destroying node talos-default-worker-1
@@ -1608,7 +1608,7 @@ NAME   TYPE   IP   CPU   RAM   DISK
 deleted context admin@talos-default from /Users/damonguo/.kube/config
 ```
 
-```plaintext
+```text
 ➜ brew uninstall talosctl
 
 ➜ brew untap siderolabs/tap

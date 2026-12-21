@@ -96,7 +96,7 @@ View server certificate information
 openssl x509 -text -noout -in star.heylinux.com.crt
 ```
 
-```plaintext
+```text
 Certificate:
     Data:
         Version: 3 (0x2)
@@ -324,7 +324,7 @@ Create `rootCA.json`, generate the similar `rootCA.heylinux.com.key`(encryption 
 cfssl gencert -initca rootCA.json | cfssljson -bare rootCA.heylinux.com
 ```
 
-```plaintext
+```text
 2021/11/13 05:11:48 [INFO] generating a new CA key and certificate from CSR
 2021/11/13 05:11:48 [INFO] generate received request
 2021/11/13 05:11:48 [INFO] received CSR
@@ -337,7 +337,7 @@ cfssl gencert -initca rootCA.json | cfssljson -bare rootCA.heylinux.com
 ls -1
 ```
 
-```plaintext
+```text
 rootCA.heylinux.com.csr
 rootCA.heylinux.com-key.pem
 rootCA.heylinux.com.pem
@@ -461,7 +461,7 @@ mv star.heylinux.com-key.pem star.heylinux.com.key
 ls -1
 ```
 
-```plaintext
+```text
 rootCA.heylinux.com.csr
 rootCA.heylinux.com.key
 rootCA.heylinux.com.pem
