@@ -38,17 +38,17 @@ Health check endpoint with dependency-aware critical checks and independent exte
 
 ### 1. Install dependencies
 
-```plain
+```plaintext
 pip install bottle
 ```
 
 ### 2. Run the script
 
-```plain
+```plaintext
 python mock-healthz-metrics.py
 ```
 
-```plain
+```plaintext
 Service endpoints available:
   Healthcheck (Text):  http://0.0.0.0:8080/healthz
   Healthcheck (JSON):  http://0.0.0.0:8080/healthz?format=json
@@ -64,7 +64,7 @@ http://127.0.0.1:8080/healthz?format=text
 
 **Healthy**
 
-```plain
+```plaintext
 HEALTH CHECK SNAPSHOT [2025-07-18 11:03:15]
 -------------------------------------------
 CHECK                   STATUS  MESSAGE
@@ -80,7 +80,7 @@ external_api/sms        ✖       external_api/sms timed out
 
 **Unhealthy**
 
-```plain
+```plaintext
 HEALTH CHECK SNAPSHOT [2025-07-18 11:05:27]
 -------------------------------------------
 CHECK                   STATUS  MESSAGE
@@ -213,7 +213,7 @@ Scrape `http://127.0.0.1:8080/metrics` by default.
 
 **Healthy**
 
-```plain
+```plaintext
 # HELP healthcheck_status Health check status (1=ok,0=error)
 # TYPE healthcheck_status gauge
 healthcheck_status{check="db_connection",type="critical"} 1
@@ -227,7 +227,7 @@ healthcheck_status{check="external_api/sms",type="external"} 0
 
 **Unhealthy**
 
-```plain
+```plaintext
 # HELP healthcheck_status Health check status (1=ok,0=error)
 # TYPE healthcheck_status gauge
 healthcheck_status{check="db_connection",type="critical"} 1
@@ -242,7 +242,7 @@ healthcheck_status{check="external_api/sms",type="external"} 1
 
 For Kubernetes livenessProbe and readinessProbe:
 
-```plain
+```plaintext
 ❯ curl -I http://127.0.0.1:8080/healthz
 HTTP/1.0 200 OK
 Date: Fri, 18 Jul 2025 03:03:31 GMT

@@ -11,7 +11,7 @@ git-crypt is a tool for encrypting and decrypting files that integrates seamless
 
 Install git-crypt and gnupg
 
-```plain
+```plaintext
 ❯ brew install git-crypt gnupg
 ```
 
@@ -19,7 +19,7 @@ Install git-crypt and gnupg
 
 Create required directories to simulate multi-user collaboration
 
-```plain
+```plaintext
 ❯ mkdir -p /Users/damonguo/Workspace/demo/{repo,gnupg_keys,tmp}
 ❯ cd /Users/damonguo/Workspace/demo/
 ❯ ls -1
@@ -40,7 +40,7 @@ drwx------@ 2 damonguo  staff  64 Jan 28 11:28 jack
 
 Clone the demo repo for user Alice and initialize the git-crypt and secret.txt
 
-```plain
+```plaintext
 ❯ cd repo
 ❯ git clone git@github.com:mcsrainbow/git-crypt-demo.git
 ❯ mv git-crypt-demo git-crypt-demo_alice
@@ -72,7 +72,7 @@ TOP SECRET from Alice
 
 Generate GPG keys for Alice, Bob and Jack
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/alice
 ❯ gpg --batch --passphrase '' --quick-generate-key "Alice <alice@example.com>" rsa4096 sign,encrypt 10y
 gpg: keybox '/Users/damonguo/Workspace/demo/gnupg_keys/alice/pubring.kbx' created
@@ -102,7 +102,7 @@ gpg: revocation certificate stored as '/Users/damonguo/Workspace/demo/gnupg_keys
 
 Export the GPG public key of Bob for Alice to import
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/bob
 ❯ gpg --armor --export bob@example.com > /Users/damonguo/Workspace/demo/tmp/bob.pub
 ❯ file /Users/damonguo/Workspace/demo/tmp/bob.pub
@@ -111,7 +111,7 @@ Export the GPG public key of Bob for Alice to import
 
 Add Alice and Bob as git-crypt collaborators and push to GitHub
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/alice
 ❯ git-crypt add-gpg-user alice@example.com
 gpg: checking the trustdb
@@ -189,7 +189,7 @@ View encrypted secret.txt as `View raw` on [GitHub](https://github.com/mcsrainbo
 
 Bob cannot view the encrypted secret.txt without unlock
 
-```plain
+```plaintext
 ❯ cd ..
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/bob
 ❯ git clone git@github.com:mcsrainbow/git-crypt-demo.git
@@ -203,7 +203,7 @@ GITCRYPT
 
 Jack cannot unlock the encrypted secret.txt without being granted
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/jack
 ❯ git-crypt unlock
 gpg: checking the trustdb
@@ -216,7 +216,7 @@ To unlock with a shared symmetric key instead, specify the path to the symmetric
 
 Bob can unlock and lock the secret.txt
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/bob
 ❯ git-crypt unlock
 gpg: checking the trustdb
@@ -235,7 +235,7 @@ GITCRYPT
 
 Bob can remove the Alice GPG key from repo
 
-```plain
+```plaintext
 ❯ git log | grep 'Add 1 git-crypt collaborator' -A5 | grep -B1 alice@example.com
         4EC36059B196849885E438499BAF6C28C32813A4
             Alice <alice@example.com>
@@ -251,7 +251,7 @@ Bob can remove the Alice GPG key from repo
 
 Alice cannot unlock the secret.txt after re-cloning the repository
 
-```plain
+```plaintext
 ❯ cd ..
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/alice
 ❯ git clone git@github.com:mcsrainbow/git-crypt-demo.git
@@ -274,7 +274,7 @@ To unlock with a shared symmetric key instead, specify the path to the symmetric
 
 View the complete git commits
 
-```plain
+```plaintext
 ❯ git log
 commit bf48d82e3ce40e237465e2af608b0ff990eb6735 (HEAD -> main, origin/main, origin/HEAD)
 Author: mcsrainbow <guosuiyu@gmail.com>

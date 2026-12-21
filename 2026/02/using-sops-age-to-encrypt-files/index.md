@@ -12,7 +12,7 @@
 
 安装 SOPS 和 age
 
-```plain
+```plaintext
 ❯ brew install sops age
 ```
 
@@ -20,7 +20,7 @@
 
 创建所需的目录以模拟多用户协作
 
-```plain
+```plaintext
 ❯ mkdir -p /Users/damonguo/Workspace/demo/sops-age/{age_keys,repo}
 ❯ cd /Users/damonguo/Workspace/demo/sops-age/
 ❯ ls -1
@@ -30,7 +30,7 @@ repo
 
 以用户 Alice 的身份新建 config.yaml
 
-```plain
+```plaintext
 ❯ cd repo
 ❯ cat > config.yaml <<EOF
 database:
@@ -54,7 +54,7 @@ EOF
 
 为用户 Alice，Bob 和 Jack 生成 age keys
 
-```plain
+```plaintext
 ❯ touch /Users/damonguo/Workspace/demo/sops-age/age_keys/{alice,bob,jack}.key
 ❯ chmod 600 /Users/damonguo/Workspace/demo/sops-age/age_keys/*.key
 
@@ -99,7 +99,7 @@ creation_rules:
 
 以用户 Alice 的身份加密 config.yaml
 
-```plain
+```plaintext
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/alice.key
 
 ❯ sops --encrypt --in-place config.yaml
@@ -136,7 +136,7 @@ sops:
 
 解密验证
 
-```plain
+```plaintext
 ❯ sops --decrypt config.yaml
 database:
   host: localhost
@@ -154,7 +154,7 @@ service:
 
 以用户 Bob 的身份尝试未授权状态下解密
 
-```plain
+```plaintext
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/bob.key
 
 ❯ sops --decrypt config.yaml
@@ -175,7 +175,7 @@ but none were.
 
 以用户 Alice 的身份授权给 Bob
 
-```plain
+```plaintext
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/alice.key
 
 ❯ vim .sops.yaml
@@ -206,7 +206,7 @@ Is this okay? (y/n):y
 
 以用户 Bob 的身份尝试已授权状态下解密
 
-```plain
+```plaintext
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/bob.key
 
 ❯ sops --decrypt config.yaml
@@ -228,7 +228,7 @@ service:
 
 已授权的用户 Bob 可以将 Alice 的密钥移除，并添加 Jack 的授权
 
-```plain
+```plaintext
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/bob.key
 
 ❯ vim .sops.yaml
@@ -260,7 +260,7 @@ Is this okay? (y/n):y
 
 用户 Alice 无法再解密 config.yaml
 
-```plain
+```plaintext
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/alice.key
 
 ❯ sops --decrypt config.yaml
@@ -288,7 +288,7 @@ but none were.
 
 用户 Bob 和 Jack 可以解密 config.yaml
 
-```plain
+```plaintext
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/jack.key
 ❯ sops --decrypt config.yaml
 database:
@@ -322,7 +322,7 @@ service:
 
 用户 Jack 可以用命令 `sops` 自动解密编辑 config.yaml，编辑完成后自动加密
 
-```plain
+```plaintext
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/jack.key
 ❯ sops config.yaml
 database:
@@ -355,7 +355,7 @@ service:
 
 查看加密后的 config.yaml 文件内容
 
-```plain
+```plaintext
 ❯ cat config.yaml
 database:
   host: localhost

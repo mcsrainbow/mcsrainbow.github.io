@@ -150,7 +150,7 @@ Set up a minimal Debezium MySQL Kafka CDC (Change Data Capture) stack using Dock
     ls -1
     ```
 
-    ```plain
+    ```plaintext
     docker-compose.yml
     mysql-init.sql
     register-mysql.json
@@ -162,7 +162,7 @@ Set up a minimal Debezium MySQL Kafka CDC (Change Data Capture) stack using Dock
     docker-compose up -d
     ```
 
-    ```plain
+    ```plaintext
     [+] Running 5/5
     ✔ Network debezium-amd64_default      Created
     ✔ Container debezium-amd64-mysql-1    Started
@@ -331,7 +331,7 @@ Set up a minimal Debezium MySQL Kafka CDC (Change Data Capture) stack using Dock
     docker-compose exec -T mysql mysql -usink -psinkpw -e "SELECT * FROM inventory.customers;"
     ```
 
-    ```plain
+    ```plaintext
     id  first_name  last_name  email                  created_at
     1   Alice       Smith      alice_new@example.com  2025-09-19 01:50:16
     3   Charlie     Wang       charlie@example.com    2025-09-19 01:58:59
@@ -343,7 +343,7 @@ Set up a minimal Debezium MySQL Kafka CDC (Change Data Capture) stack using Dock
     docker-compose exec -T mysql mysql -usink -psinkpw -e "SELECT * FROM inventory.customers_mirror;"
     ```
 
-    ```plain
+    ```plaintext
     id  first_name  last_name  email                  created_at
     1   Alice       Smith      alice_new@example.com  2025-09-19 01:50:16
     3   Charlie     Wang       charlie@example.com    2025-09-19 01:58:59

@@ -39,7 +39,7 @@ yum -y update
 
 Configure /etc/hostname
 
-```plain
+```plaintext
 [root@kubeadm01 ~]# cat > /etc/hostname <<EOF
 kubeadm01
 EOF
@@ -205,7 +205,7 @@ kubeadm config images pull --kubernetes-version v1.22.1
 
 Run init on kubeadm01(replace the CIDR of Node, Pod and Service networks as required)
 
-```plain
+```plaintext
 # Networks:
 # Node: 172.31.0.0/16
 # Pod: 10.192.0.0/16
@@ -221,7 +221,7 @@ Run init on kubeadm01(replace the CIDR of Node, Pod and Service networks as requ
 --token-ttl=0
 ```
 
-```plain
+```plaintext
 Your Kubernetes control-plane has initialized successfully!
 
 To start using your cluster, you need to run the following as a regular user:
@@ -246,7 +246,7 @@ kubeadm join 172.31.8.8:6443 --token 2333y7.y7xev857t8n4w5em \
 
 Create .kube/config on kubeadm01
 
-```plain
+```plaintext
 [root@kubeadm01 ~]# mkdir -p $HOME/.kube
 [root@kubeadm01 ~]# cp /etc/kubernetes/admin.conf $HOME/.kube/config
 
@@ -257,7 +257,7 @@ Create .kube/config on kubeadm01
 
 Join the cluster via command on kubeadm02 and kubeadm03(repace the values as required)
 
-```plain
+```plaintext
 [root@kubeadm02 ~]# kubeadm join 172.31.8.8:6443 --ignore-preflight-errors=swap \
         --token 2333y7.y7xev857t8n4w5em \
         --discovery-token-ca-cert-hash sha256:df7857bdae645dad4072db71ae9e92efd248ead2d8fb184edd1720a4cddc5049
@@ -267,7 +267,7 @@ Join the cluster via command on kubeadm02 and kubeadm03(repace the values as req
         --discovery-token-ca-cert-hash sha256:df7857bdae645dad4072db71ae9e92efd248ead2d8fb184edd1720a4cddc5049
 ```
 
-```plain
+```plaintext
 This node has joined the cluster:
 * Certificate signing request was sent to apiserver and a response was received.
 * The Kubelet was informed of the new secure connection details.
@@ -277,11 +277,11 @@ Run 'kubectl get nodes' on the control-plane to see this node join the cluster.
 
 Check all Nodes status on kubeadm01
 
-```plain
+```plaintext
 [centos@kubeadm01 ~]$ kubectl get nodes 
 ```
 
-```plain
+```plaintext
 NAME        STATUS   ROLES                  AGE     VERSION
 kubeadm01   Ready    control-plane,master   5m      v1.22.1
 kubeadm02   Ready    <none>                 7m      v1.22.1
@@ -290,7 +290,7 @@ kubeadm03   Ready    <none>                 9m      v1.22.1
 
 Install Flannel on kubeadm01(replace the CIDR of Pod network as required)
 
-```plain
+```plaintext
 [centos@kubeadm01 ~]$ mkdir flannel 
 [centos@kubeadm01 ~]$ cd flannel
 [centos@kubeadm01 flannel]$ wget https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
@@ -307,13 +307,13 @@ Install Flannel on kubeadm01(replace the CIDR of Pod network as required)
     }
 ```
 
-```plain
+```plaintext
 [centos@kubeadm01 flannel]$ kubectl create -f kube-flannel.yml
 ```
 
 Fix scheduler and controller-manager on kubeadm01
 
-```plain
+```plaintext
 [centos@kubeadm01 ~]$ sudo cp -rpa /etc/kubernetes/manifests/etc/kubernetes/manifests.default
 [centos@kubeadm01 ~]$ sudo sed -i '/port=0/d' /etc/kubernetes/manifests/kube-scheduler.yaml
 [centos@kubeadm01 ~]$ sudo sed -i '/port=0/d' /etc/kubernetes/manifests/kube-controller-manager.yaml
@@ -323,11 +323,11 @@ Fix scheduler and controller-manager on kubeadm01
 
 Check clusterservice status on kubeadm01
 
-```plain
+```plaintext
 [centos@kubeadm01 ~]$ kubectl get cs
 ```
 
-```plain
+```plaintext
 NAME                 STATUS    MESSAGE                         ERROR
 scheduler            Healthy   ok                              
 controller-manager   Healthy   ok                              
@@ -336,11 +336,11 @@ etcd-0               Healthy   {"health":"true","reason":""}
 
 Check all Pods status on kubeadm01
 
-```plain
+```plaintext
 [centos@kubeadm01 flannel]$ kubectl get pod --all-namespaces
 ```
 
-```plain
+```plaintext
 NAMESPACE              NAME                                        READY   STATUS      RESTARTS   AGE
 kube-system            coredns-78fcd69978-99vcx                    1/1     Running     0          5m
 kube-system            coredns-78fcd69978-lm5bt                    1/1     Running     0          5m

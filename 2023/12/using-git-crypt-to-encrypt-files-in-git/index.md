@@ -11,7 +11,7 @@ git-crypt 是一个用于加密和解密文件的工具，可以与 Git 仓库�
 
 安装 git-crypt 和 gnupg
 
-```plain
+```plaintext
 ❯ brew install git-crypt gnupg
 ```
 
@@ -19,7 +19,7 @@ git-crypt 是一个用于加密和解密文件的工具，可以与 Git 仓库�
 
 创建所需的目录以模拟多用户协作
 
-```plain
+```plaintext
 ❯ mkdir -p /Users/damonguo/Workspace/demo/{repo,gnupg_keys,tmp}
 ❯ cd /Users/damonguo/Workspace/demo/
 ❯ ls -1
@@ -40,7 +40,7 @@ drwx------@ 2 damonguo  staff  64 Jan 28 11:28 jack
 
 以用户 Alice 的身份克隆 Git 仓库并初始化 git-crypt 和 secret.txt
 
-```plain
+```plaintext
 ❯ cd repo
 ❯ git clone git@github.com:mcsrainbow/git-crypt-demo.git
 ❯ mv git-crypt-demo git-crypt-demo_alice
@@ -72,7 +72,7 @@ TOP SECRET from Alice
 
 为用户 Alice，Bob 和 Jack 生成 GPG keys
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/alice
 ❯ gpg --batch --passphrase '' --quick-generate-key "Alice <alice@example.com>" rsa4096 sign,encrypt 10y
 gpg: keybox '/Users/damonguo/Workspace/demo/gnupg_keys/alice/pubring.kbx' created
@@ -102,7 +102,7 @@ gpg: revocation certificate stored as '/Users/damonguo/Workspace/demo/gnupg_keys
 
 导出 Bob 的 GPG public key，提供给 Alice 导入
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/bob
 ❯ gpg --armor --export bob@example.com > /Users/damonguo/Workspace/demo/tmp/bob.pub
 ❯ file /Users/damonguo/Workspace/demo/tmp/bob.pub
@@ -111,7 +111,7 @@ gpg: revocation certificate stored as '/Users/damonguo/Workspace/demo/gnupg_keys
 
 将 Alice 和 Bob 添加为 git-crypt 协作者，并推送到 GitHub
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/alice
 ❯ git-crypt add-gpg-user alice@example.com
 gpg: checking the trustdb
@@ -189,7 +189,7 @@ To github.com:mcsrainbow/git-crypt-demo.git
 
 Bob 在未解锁的情况下无法查看加密的 secret.text
 
-```plain
+```plaintext
 ❯ cd ..
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/bob
 ❯ git clone git@github.com:mcsrainbow/git-crypt-demo.git
@@ -203,7 +203,7 @@ GITCRYPT
 
 未经授权，Jack 无法解锁加密的 secret.text
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/jack
 ❯ git-crypt unlock
 gpg: checking the trustdb
@@ -216,7 +216,7 @@ To unlock with a shared symmetric key instead, specify the path to the symmetric
 
 Bob 可以解锁和锁定 secret.txt
 
-```plain
+```plaintext
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/bob
 ❯ git-crypt unlock
 gpg: checking the trustdb
@@ -235,7 +235,7 @@ GITCRYPT
 
 Bob 可以从仓库中移除 Alice 的 GPG 密钥
 
-```plain
+```plaintext
 ❯ git log | grep 'Add 1 git-crypt collaborator' -A5 | grep -B1 alice@example.com
         4EC36059B196849885E438499BAF6C28C32813A4
             Alice <alice@example.com>
@@ -251,7 +251,7 @@ Bob 可以从仓库中移除 Alice 的 GPG 密钥
 
 Alice 在重新克隆仓库后无法解锁 secret.txt
 
-```plain
+```plaintext
 ❯ cd ..
 ❯ export GNUPGHOME=/Users/damonguo/Workspace/demo/gnupg_keys/alice
 ❯ git clone git@github.com:mcsrainbow/git-crypt-demo.git
@@ -274,7 +274,7 @@ To unlock with a shared symmetric key instead, specify the path to the symmetric
 
 查看完整的 Git 提交
 
-```plain
+```plaintext
 ❯ git log
 commit bf48d82e3ce40e237465e2af608b0ff990eb6735 (HEAD -> main, origin/main, origin/HEAD)
 Author: mcsrainbow <guosuiyu@gmail.com>

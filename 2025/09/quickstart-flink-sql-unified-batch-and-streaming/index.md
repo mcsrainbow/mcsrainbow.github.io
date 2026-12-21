@@ -21,7 +21,7 @@
 
 ### 目录结构
 
-```plain
+```plaintext
 .
 ├── flink
 │   ├── conf
@@ -430,7 +430,7 @@ docker-compose pull
 docker-compose up -d --scale taskmanager=4
 ```
 
-```plain
+```plaintext
 [+] Running 7/7
  ✔ Network flink-amd64_default          Created
  ✔ Container flink-amd64-jobmanager-1   Started
@@ -448,7 +448,7 @@ docker-compose up -d --scale taskmanager=4
 docker-compose ps --format "table {{.Name}}\t{{.Service}}\t{{.Status}}"
 ```
 
-```plain
+```plaintext
 NAME                        SERVICE       STATUS
 flink-amd64-adminer-1       adminer       Up 3 minutes
 flink-amd64-jobmanager-1    jobmanager    Up 3 minutes
@@ -467,7 +467,7 @@ flink-amd64-taskmanager-4   taskmanager   Up 3 minutes
 docker-compose exec -T jobmanager /opt/flink/bin/sql-client.sh -f /opt/sql/01_kafka_cdc.sql
 ```
 
-```plain
+```plaintext
 ...
 
 Flink SQL>
@@ -486,7 +486,7 @@ done.
 docker-compose exec -T jobmanager /opt/flink/bin/sql-client.sh -f /opt/sql/02_paimon_cdc.sql
 ```
 
-```plain
+```plaintext
 ...
 
 Flink SQL>
@@ -552,7 +552,7 @@ done.
 docker-compose exec -T jobmanager /opt/flink/bin/sql-client.sh -f /opt/sql/03_topn_batch.sql
 ```
 
-```plain
+```plaintext
 ...
 
 Flink SQL>
@@ -597,7 +597,7 @@ DELETE FROM sales.orders WHERE order_id = 6003;
 docker-compose exec -T jobmanager /opt/flink/bin/sql-client.sh -f /opt/sql/04_paimon_read.sql
 ```
 
-```plain
+```plaintext
 ...
 
 Flink SQL>
@@ -643,7 +643,7 @@ done.
 tree output
 ```
 
-```plain
+```plaintext
 output
 ├── checkpoints
 ├── top_customers
