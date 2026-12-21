@@ -24,7 +24,7 @@ With the [age](https://github.com/FiloSottile/age), it offers more convenient pr
 
 Install SOPS and age
 
-```plaintext
+```text
 ❯ brew install sops age
 ```
 
@@ -32,7 +32,7 @@ Install SOPS and age
 
 Create required directories to simulate multi-user collaboration
 
-```plaintext
+```text
 ❯ mkdir -p /Users/damonguo/Workspace/demo/sops-age/{age_keys,repo}
 ❯ cd /Users/damonguo/Workspace/demo/sops-age/
 ❯ ls -1
@@ -42,7 +42,7 @@ repo
 
 As user Alice, create config.yaml
 
-```plaintext
+```text
 ❯ cd repo
 ❯ cat > config.yaml <<EOF
 database:
@@ -66,7 +66,7 @@ EOF
 
 For users Alice, Bob, and Jack, generate age keys
 
-```plaintext
+```text
 ❯ touch /Users/damonguo/Workspace/demo/sops-age/age_keys/{alice,bob,jack}.key
 ❯ chmod 600 /Users/damonguo/Workspace/demo/sops-age/age_keys/*.key
 
@@ -111,7 +111,7 @@ creation_rules:
 
 As user Alice, encrypt config.yaml
 
-```plaintext
+```text
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/alice.key
 
 ❯ sops --encrypt --in-place config.yaml
@@ -148,7 +148,7 @@ sops:
 
 Decrypt to verify
 
-```plaintext
+```text
 ❯ sops --decrypt config.yaml
 database:
   host: localhost
@@ -166,7 +166,7 @@ service:
 
 As user Bob, try to decrypt without authorization
 
-```plaintext
+```text
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/bob.key
 
 ❯ sops --decrypt config.yaml
@@ -187,7 +187,7 @@ but none were.
 
 As user Alice, authorize Bob
 
-```plaintext
+```text
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/alice.key
 
 ❯ vim .sops.yaml
@@ -218,7 +218,7 @@ Is this okay? (y/n):y
 
 As user Bob, try to decrypt with authorization
 
-```plaintext
+```text
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/bob.key
 
 ❯ sops --decrypt config.yaml
@@ -240,7 +240,7 @@ service:
 
 The authorized user Bob can remove Alice's key and add Jack's authorization
 
-```plaintext
+```text
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/bob.key
 
 ❯ vim .sops.yaml
@@ -272,7 +272,7 @@ Is this okay? (y/n):y
 
 User Alice cannot decrypt config.yaml anymore
 
-```plaintext
+```text
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/alice.key
 
 ❯ sops --decrypt config.yaml
@@ -300,7 +300,7 @@ but none were.
 
 Users Bob and Jack can decrypt config.yaml
 
-```plaintext
+```text
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/jack.key
 ❯ sops --decrypt config.yaml
 database:
@@ -334,7 +334,7 @@ service:
 
 User Jack can use `sops` to decrypt-edit config.yaml, then re-encrypt on save
 
-```plaintext
+```text
 ❯ export SOPS_AGE_KEY_FILE=/Users/damonguo/Workspace/demo/sops-age/age_keys/jack.key
 ❯ sops config.yaml
 database:
@@ -367,7 +367,7 @@ service:
 
 View the encrypted config.yaml
 
-```plaintext
+```text
 ❯ cat config.yaml
 database:
   host: localhost
